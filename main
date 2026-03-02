@@ -1,6 +1,21 @@
 from fastapi_project import FastAPI
+from datetime import date
 app = FastAPI
 @app.get("/")
 def read_root():
     return {"Hello": "World"}
 
+@app.post("/equipment")
+def create_server():
+
+
+@app.delete("/equipment/{id}")
+def delete_server():
+
+
+class Server(BaseModel):
+    vendor: str
+    serial: str
+    arrival_date: date
+    warranty_end_date: date
+    part_number: int
